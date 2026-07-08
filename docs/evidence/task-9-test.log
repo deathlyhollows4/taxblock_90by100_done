@@ -1,0 +1,15 @@
+
+> taxblock-site-rebuild@0.1.0 test
+> vitest run
+
+
+ RUN  v4.1.10 /Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild
+
+
+ Test Files  2 passed (2)
+      Tests  8 passed (8)
+   Start at  11:43:04
+   Duration  403ms (transform 71ms, setup 0ms, import 109ms, tests 10ms, environment 0ms)
+
+
+exit_status=0

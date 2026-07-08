@@ -1,0 +1,35 @@
+
+> taxblock-site-rebuild@0.1.0 build
+> next build
+
+▲ Next.js 16.2.10 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.1s
+  Running TypeScript ...
+  Finished TypeScript in 2.6s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/40) ...
+  Generating static pages using 7 workers (10/40)
+  Generating static pages using 7 workers (20/40)
+  Generating static pages using 7 workers (30/40)
+✓ Generating static pages using 7 workers (40/40) in 426ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ● /[...slug]
+│ ├ /services
+│ ├ /services/assisted-itr-filing
+│ ├ /services/self-itr-filing
+│ └ [+32 more paths]
+├ ○ /robots.txt
+└ ○ /sitemap.xml
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+
+exit_status=0

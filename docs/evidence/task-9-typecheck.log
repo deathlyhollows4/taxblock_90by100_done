@@ -1,0 +1,6 @@
+
+> taxblock-site-rebuild@0.1.0 typecheck
+> tsc --noEmit
+
+
+exit_status=0

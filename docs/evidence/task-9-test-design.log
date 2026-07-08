@@ -1,0 +1,351 @@
+
+> taxblock-site-rebuild@0.1.0 test:design
+> playwright test tests/design-remediation.spec.ts
+
+[WebServer] (node:40543) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 54 tests using 2 workers
+
+(node:40605) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:40606) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40666) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40671) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40728) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40750) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40769) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40770) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40771) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40780) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] (node:40781) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[WebServer]
+[WebServer] - A server/client branch `if (typeof window !== 'undefined')`.
+[WebServer] - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+[WebServer] - Date formatting in a user's locale which doesn't match the server.
+[WebServer] - External changing data without sending a snapshot of it along with the HTML.
+[WebServer] - Invalid HTML tag nesting.
+[WebServer]
+[WebServer] It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+[WebServer]
+[WebServer] https://react.dev/link/hydration-mismatch
+[WebServer]
+[WebServer]   ...
+[WebServer]     <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+[WebServer]       <LoadingBoundary name="login/" loading={null}>
+[WebServer]         <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+[WebServer]           <RedirectBoundary>
+[WebServer]             <RedirectErrorBoundary router={{...}}>
+[WebServer]               <InnerLayoutRouter url="/login" tree={[...]} params={{slug:[...]}} cacheNode={{rsc:<Fragment>, ...}} ...>
+[WebServer]                 <SegmentViewNode type="page" pagePath="[...slug]/...">
+[WebServer]                   <SegmentTrieNode>
+[WebServer]                   <DynamicPage>
+[WebServer]                     <AuthPage>
+[WebServer]                       <main>
+[WebServer]                         <section className="relative m...">
+[WebServer]                           <div>
+[WebServer]                           <div className="relative m...">
+[WebServer]                             <div>
+[WebServer]                             <Suspense fallback={<div>}>
+[WebServer]                               <AuthForm mode="login">
+[WebServer]                                 <form
+[WebServer] +                                 className="surface-card-strong reveal reveal-pop mx-auto w-full max-w-md rounded-3xl..."
+[WebServer] -                                 className="surface-card-strong reveal reveal-pop mx-auto w-full max-w-md rounded-3xl..."
+[WebServer]                                   method="post"
+[WebServer]                                   noValidate={false}
+[WebServer]                                   onSubmit={function handleSubmit}
+[WebServer]                                 >
+[WebServer]                 ...
+[WebServer]               ...
+[WebServer]
+[WebServer]     at <unknown> (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:3439:25)
+[WebServer]     at runWithFiberInDEV (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:965:74)
+[WebServer]     at emitPendingHydrationWarnings (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:3438:13)
+[WebServer]     at completeWork (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:7065:32)
+[WebServer]     at runWithFiberInDEV (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:965:74)
+[WebServer]     at completeUnitOfWork (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9622:23)
+[WebServer]     at performUnitOfWork (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9557:28)
+[WebServer]     at workLoopConcurrentByScheduler (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9551:58)
+[WebServer]     at renderRootConcurrent (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9534:71)
+[WebServer]     at performWorkOnRoot (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9061:150)
+[WebServer]     at performWorkOnRootViaSchedulerTask (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:10255:9)
+[WebServer]     at MessagePort.performWorkUntilDeadline (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_1amofcm._.js:2647:64) (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:3439:25)
+[WebServer] (node:40782) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40791) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40792) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [mobile-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 360px (6.5s)
+  ✓   2 [desktop-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 360px (6.5s)
+[WebServer] (node:40803) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40822) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40831) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40833) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40834) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40844) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] (node:40845) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40854) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40855) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   4 [desktop-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 390px (4.6s)
+  ✓   3 [mobile-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 390px (4.6s)
+[WebServer] (node:40857) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40869) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40881) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40882) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40885) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40894) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] (node:40895) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40904) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40905) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   6 [mobile-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 430px (5.1s)
+  ✓   5 [desktop-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 430px (5.1s)
+[WebServer] (node:40914) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40926) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40930) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40933) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40942) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40943) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40953) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] (node:40955) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40966) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40976) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40977) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   7 [mobile-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 768px (6.6s)
+  ✓   8 [desktop-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 768px (6.6s)
+[WebServer] (node:40999) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41000) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41009) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41011) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41012) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41038) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41047) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41051) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41052) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41061) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   9 [mobile-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 1024px (7.3s)
+  ✓  10 [desktop-chrome] › tests/design-remediation.spec.ts:49:9 › mobile design remediation › all core routes avoid horizontal overflow at 1024px (7.3s)
+[WebServer] [browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] [browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+  ✓  12 [desktop-chrome] › tests/design-remediation.spec.ts:60:7 › mobile design remediation › mobile menu closes after choosing a service route (913ms)
+  ✓  11 [mobile-chrome] › tests/design-remediation.spec.ts:60:7 › mobile design remediation › mobile menu closes after choosing a service route (941ms)
+[WebServer] (node:41125) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  13 [desktop-chrome] › tests/design-remediation.spec.ts:72:7 › mobile design remediation › mobile menu closes on Escape and backdrop click (736ms)
+  ✓  14 [mobile-chrome] › tests/design-remediation.spec.ts:72:7 › mobile design remediation › mobile menu closes on Escape and backdrop click (780ms)
+[WebServer] (node:41184) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] [browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+  ✓  15 [desktop-chrome] › tests/design-remediation.spec.ts:86:7 › mobile design remediation › mobile menu closes after pathname changes outside the menu click-close path (751ms)
+  ✓  16 [mobile-chrome] › tests/design-remediation.spec.ts:86:7 › mobile design remediation › mobile menu closes after pathname changes outside the menu click-close path (698ms)
+[WebServer] (node:41233) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  17 [desktop-chrome] › tests/design-remediation.spec.ts:100:7 › mobile design remediation › current route is marked in mobile navigation only for the active link (605ms)
+  ✓  18 [mobile-chrome] › tests/design-remediation.spec.ts:100:7 › mobile design remediation › current route is marked in mobile navigation only for the active link (675ms)
+[WebServer] (node:41266) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  19 [desktop-chrome] › tests/design-remediation.spec.ts:112:7 › mobile design remediation › paid service form is not covered by sticky widgets while focused (680ms)
+[WebServer] (node:41278) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  20 [mobile-chrome] › tests/design-remediation.spec.ts:112:7 › mobile design remediation › paid service form is not covered by sticky widgets while focused (637ms)
+[WebServer] (node:41334) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+[WebServer]
+[WebServer] - A server/client branch `if (typeof window !== 'undefined')`.
+[WebServer] - Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+[WebServer] - Date formatting in a user's locale which doesn't match the server.
+[WebServer] - External changing data without sending a snapshot of it along with the HTML.
+[WebServer] - Invalid HTML tag nesting.
+[WebServer]
+[WebServer] It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+[WebServer]
+[WebServer] https://react.dev/link/hydration-mismatch
+[WebServer]
+[WebServer]   ...
+[WebServer]     <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+[WebServer]       <LoadingBoundary name="register/" loading={null}>
+[WebServer]         <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+[WebServer]           <RedirectBoundary>
+[WebServer]             <RedirectErrorBoundary router={{...}}>
+[WebServer]               <InnerLayoutRouter url="/register" tree={[...]} params={{slug:[...]}} cacheNode={{rsc:<Fragment>, ...}} ...>
+[WebServer]                 <SegmentViewNode type="page" pagePath="[...slug]/...">
+[WebServer]                   <SegmentTrieNode>
+[WebServer]                   <DynamicPage>
+[WebServer]                     <AuthPage>
+[WebServer]                       <main>
+[WebServer]                         <section className="relative m...">
+[WebServer]                           <div>
+[WebServer]                           <div className="relative m...">
+[WebServer]                             <div>
+[WebServer]                             <Suspense fallback={<div>}>
+[WebServer]                               <AuthForm mode="register">
+[WebServer]                                 <form
+[WebServer] +                                 className="surface-card-strong reveal reveal-pop mx-auto w-full max-w-md rounded-3xl..."
+[WebServer] -                                 className="surface-card-strong reveal reveal-pop mx-auto w-full max-w-md rounded-3xl..."
+[WebServer]                                   method="post"
+[WebServer]                                   noValidate={false}
+[WebServer]                                   onSubmit={function handleSubmit}
+[WebServer]                                 >
+[WebServer]                 ...
+[WebServer]               ...
+[WebServer]
+[WebServer]     at <unknown> (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:3439:25)
+[WebServer]     at runWithFiberInDEV (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:965:74)
+[WebServer]     at emitPendingHydrationWarnings (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:3438:13)
+[WebServer]     at completeWork (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:7065:32)
+[WebServer]     at runWithFiberInDEV (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:965:74)
+[WebServer]     at completeUnitOfWork (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9622:23)
+[WebServer]     at performUnitOfWork (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9557:28)
+[WebServer]     at workLoopConcurrentByScheduler (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9551:58)
+[WebServer]     at renderRootConcurrent (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9534:71)
+[WebServer]     at performWorkOnRoot (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9061:150)
+[WebServer]     at performWorkOnRootViaSchedulerTask (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:10255:9)
+[WebServer]     at MessagePort.performWorkUntilDeadline (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_1amofcm._.js:2647:64) (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:3439:25)
+[WebServer] (node:41356) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  21 [desktop-chrome] › tests/design-remediation.spec.ts:134:7 › mobile design remediation › forms keep controls contained on narrow mobile (1.4s)
+  ✓  22 [mobile-chrome] › tests/design-remediation.spec.ts:134:7 › mobile design remediation › forms keep controls contained on narrow mobile (1.5s)
+  ✓  23 [desktop-chrome] › tests/design-remediation.spec.ts:155:7 › mobile design remediation › contact and careers show form completion path in the first mobile journey (813ms)
+  ✓  24 [mobile-chrome] › tests/design-remediation.spec.ts:155:7 › mobile design remediation › contact and careers show form completion path in the first mobile journey (775ms)
+[WebServer] (node:41389) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  25 [desktop-chrome] › tests/design-remediation.spec.ts:191:7 › mobile design remediation › first visit service page keeps cookie consent compact and non-blocking (544ms)
+  ✓  26 [mobile-chrome] › tests/design-remediation.spec.ts:191:7 › mobile design remediation › first visit service page keeps cookie consent compact and non-blocking (549ms)
+[WebServer] (node:41414) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41417) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41429) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  27 [desktop-chrome] › tests/design-remediation.spec.ts:208:7 › mobile design remediation › service pages keep enquiry-first CTAs and current service identity (1.6s)
+  ✓  28 [mobile-chrome] › tests/design-remediation.spec.ts:208:7 › mobile design remediation › service pages keep enquiry-first CTAs and current service identity (1.6s)
+  ✓  29 [desktop-chrome] › tests/design-remediation.spec.ts:233:7 › mobile design remediation › rendered internal links use canonical contact route (1.0s)
+  ✓  30 [mobile-chrome] › tests/design-remediation.spec.ts:233:7 › mobile design remediation › rendered internal links use canonical contact route (1.0s)
+[WebServer] (node:41464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+[WebServer] (node:41471) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  32 [mobile-chrome] › tests/design-remediation.spec.ts:263:7 › mobile design remediation › no debug launcher is visible in static-facing routes (1.9s)
+  ✓  31 [desktop-chrome] › tests/design-remediation.spec.ts:263:7 › mobile design remediation › no debug launcher is visible in static-facing routes (1.9s)
+[WebServer] (node:41486) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  34 [desktop-chrome] › tests/design-remediation.spec.ts:273:9 › trust and information architecture remediation › /privacy shows legal trust metadata above legal copy (485ms)
+  ✓  33 [mobile-chrome] › tests/design-remediation.spec.ts:273:9 › trust and information architecture remediation › /privacy shows legal trust metadata above legal copy (508ms)
+[WebServer] (node:41489) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  35 [desktop-chrome] › tests/design-remediation.spec.ts:273:9 › trust and information architecture remediation › /terms shows legal trust metadata above legal copy (469ms)
+  ✓  36 [mobile-chrome] › tests/design-remediation.spec.ts:273:9 › trust and information architecture remediation › /terms shows legal trust metadata above legal copy (472ms)
+[WebServer] (node:41500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  38 [mobile-chrome] › tests/design-remediation.spec.ts:273:9 › trust and information architecture remediation › /refund-policy shows legal trust metadata above legal copy (515ms)
+  ✓  37 [desktop-chrome] › tests/design-remediation.spec.ts:273:9 › trust and information architecture remediation › /refund-policy shows legal trust metadata above legal copy (547ms)
+  ✓  40 [desktop-chrome] › tests/design-remediation.spec.ts:292:9 › trust and information architecture remediation › /login shows auth preview warning before action (497ms)
+  ✓  39 [mobile-chrome] › tests/design-remediation.spec.ts:292:9 › trust and information architecture remediation › /login shows auth preview warning before action (506ms)
+[WebServer] (node:41514) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  41 [desktop-chrome] › tests/design-remediation.spec.ts:292:9 › trust and information architecture remediation › /register shows auth preview warning before action (516ms)
+  ✓  42 [mobile-chrome] › tests/design-remediation.spec.ts:292:9 › trust and information architecture remediation › /register shows auth preview warning before action (515ms)
+[WebServer] (node:41517) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  43 [desktop-chrome] › tests/design-remediation.spec.ts:304:7 › trust and information architecture remediation › tools cards offer real next steps (400ms)
+  ✓  44 [mobile-chrome] › tests/design-remediation.spec.ts:304:7 › trust and information architecture remediation › tools cards offer real next steps (399ms)
+  ✓  46 [mobile-chrome] › tests/design-remediation.spec.ts:311:7 › trust and information architecture remediation › dashboard is framed as a static preview with real next actions (443ms)
+  ✓  45 [desktop-chrome] › tests/design-remediation.spec.ts:311:7 › trust and information architecture remediation › dashboard is framed as a static preview with real next actions (463ms)
+[WebServer] (node:41523) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  48 [desktop-chrome] › tests/design-remediation.spec.ts:319:7 › trust and information architecture remediation › about page avoids duplicate establishment badge hierarchy (739ms)
+  ✓  47 [mobile-chrome] › tests/design-remediation.spec.ts:319:7 › trust and information architecture remediation › about page avoids duplicate establishment badge hierarchy (754ms)
+[WebServer] (node:41538) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  50 [mobile-chrome] › tests/design-remediation.spec.ts:325:7 › trust and information architecture remediation › homepage and services expose decision criteria before generic catalog (959ms)
+  ✓  49 [desktop-chrome] › tests/design-remediation.spec.ts:325:7 › trust and information architecture remediation › homepage and services expose decision criteria before generic catalog (961ms)
+[WebServer] (node:41545) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  52 [desktop-chrome] › tests/design-remediation.spec.ts:346:7 › trust and information architecture remediation › FAQ default is curated and blog filters stay compact on mobile (607ms)
+[WebServer] (node:41552) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+  ✓  51 [mobile-chrome] › tests/design-remediation.spec.ts:346:7 › trust and information architecture remediation › FAQ default is curated and blog filters stay compact on mobile (895ms)
+[WebServer] [browser] Image with src "/blog-covers/foreign-assets-foreign-income.svg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[WebServer] Read more: https://nextjs.org/docs/app/api-reference/components/image#loading (file:///Users/vidhantomar/Desktop/beta aftermath/alok-sir/Project-1-taxblock-business-audit/site-rebuild/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+  ✓  53 [desktop-chrome] › tests/design-remediation.spec.ts:358:7 › trust and information architecture remediation › imageless blog cards render fallback media and stay readable on mobile (466ms)
+  ✓  54 [mobile-chrome] › tests/design-remediation.spec.ts:358:7 › trust and information architecture remediation › imageless blog cards render fallback media and stay readable on mobile (302ms)
+
+  54 passed (50.2s)
+
+exit_status=0
